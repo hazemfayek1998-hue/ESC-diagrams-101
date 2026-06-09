@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "esc-diagrams-101",
+  "compatibility_date": "2026-06-09",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "esc-puzzle"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
